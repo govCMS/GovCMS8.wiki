@@ -1,6 +1,7 @@
 These instructions assume you have used Composer to install the govCMS8
 
 All tasks in this project can be listed via the command:
+
     $ cd MYPROJECT
     $ ./bin/phing -l
 
