@@ -3,7 +3,7 @@ These instructions assume you have used Composer to install the govCMS8
 ## PHPUnit
 
     $ cd MYPROJECT
-    $ ./bin/phing tests:phpunit
+    $ ./bin/phing test:phpunit
 
 ## Behat
 
