@@ -1,1 +1,1 @@
-Welcome to the govCMS8 wiki!
+The wiki for GovCMS lives at [https://github.com/govCMS/govCMS/wiki](https://github.com/govCMS/govCMS/wiki).
