@@ -1,1 +1,1 @@
-The wiki for GovCMS lives at [https://github.com/govCMS/govCMS/wiki](https://github.com/govCMS/govCMS/wiki).
+The wiki for GovCMS lives at [govcms.gov.au/wiki-home](https://govcms.gov.au/wiki-home).
